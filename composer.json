@@ -1,0 +1,44 @@
+{
+    "name": "daniel-km/omeka-s-module-api-unescaped-json",
+    "type": "omeka-s-module",
+    "description": "Module for Omeka S: Override the api json renderer to output readable unicode and unescaped json with pretty print support.",
+    "keywords": [
+        "Omeka S",
+        "Omeka S module",
+        "feature",
+        "extension",
+        "plugin",
+        "helper",
+        "block",
+        "admin"
+    ],
+    "license": "CECILL-2.1",
+    "homepage": "https://gitlab.com/Daniel-KM/Omeka-S-module-ApiUnescapedJson",
+    "authors": [
+        {
+            "name": "Daniel Berthereau",
+            "email": "Daniel.packagist@Berthereau.net"
+        }
+    ],
+    "support": {
+        "issues": "https://gitlab.com/Daniel-KM/Omeka-S-module-ApiUnescapedJson/-/issues",
+        "forum": "https://forum.omeka.org/"
+    },
+    "_require (not set until Omeka S merges PR #2432)": {
+        "omeka/omeka-s": "^4.1",
+        "daniel-km/omeka-s-module-common": "*"
+    },
+    "autoload": {
+        "psr-4": {
+            "Next\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "NextTest\\": "tests/ApiUnescapedJsonTest/"
+        }
+    },
+    "extra": {
+        "installer-name": "ApiUnescapedJson"
+    }
+}
